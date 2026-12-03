@@ -1,0 +1,718 @@
+{
+ "sources": {
+  "norayr": {
+   "name": "Архив на Норайр Чилингарян — касета, продавана с Правец 8Д",
+   "url": "https://norayr.am/RetroComputing/Oric/old/homepage/bulgarian_games.html"
+  },
+  "tzvetkov": {
+   "name": "Архив на Венцислав Цветков (drhirudo.hit.bg), чрез norayr.am",
+   "url": "https://norayr.am/RetroComputing/Oric/old/homepage/bulgarian_games.html"
+  },
+  "electron": {
+   "name": "Черна касета на завод „Електрон“ (Лвов), продавана с Правец 8Д",
+   "url": "https://norayr.am/RetroComputing/Oric/old/homepage/electron.zip"
+  },
+  "electron2": {
+   "name": "Синя касета на завод „Електрон“ (Лвов) — дигитализирана от iandevpro",
+   "url": "https://github.com/iandevpro/pravetz-8d-electron-tapes"
+  },
+  "raxiss": {
+   "name": "raxiss, 2020 — нов български софтуер за Правец 8Д",
+   "url": "https://www.sandacite.com/forum/index.php?topic=15011.0"
+  },
+  "software": {
+   "name": "Програми от архива на norayr.am",
+   "url": "https://norayr.am/RetroComputing/Oric/old/homepage/software.html"
+  },
+  "greenhamr": {
+   "name": "Системни дискети на 8D-DOS — проект PRAVETZ-8D-Oric-Atmos (GreenHamr)",
+   "url": "https://github.com/GreenHamr/PRAVETZ-8D-Oric-Atmos"
+  },
+  "sofiaprint": {
+   "name": "Сайтът „Pravetz 8D“ на sofiaprint.com (2008), чрез Internet Archive",
+   "url": "https://web.archive.org/web/2008/http://www.sofiaprint.com/pravetz8d/"
+  },
+  "hirudov": {
+   "name": "Сайтът на Венцислав Цветков (hirudov.com) — Орик Атмос / Правец-8Д",
+   "url": "http://hirudov.com/oric/Oric_bg.php"
+  },
+  "govor": {
+   "name": "„Говор“ за Правец 82 (github.com/nikolay/govor, MIT), пренесена за Правец 8Д тук",
+   "url": "https://github.com/nikolay/govor"
+  }
+ },
+ "programs": [
+  {
+   "id": "luna",
+   "title": "Луна (Лунная экспедиция)",
+   "category": "Игри",
+   "author": "Електрон-програма, Лвов",
+   "source": "norayr",
+   "description": "Спасете четирима учени, попаднали в огромна пещера под лунната повърхност. Корабът трудно се управлява. SPACE — инструкции, RETURN — игра."
+  },
+  {
+   "id": "gobbler",
+   "title": "Ghost Gobbler",
+   "category": "Игри",
+   "author": "Ian Hothersall (IJK); адаптация Борислав Захариев",
+   "source": "norayr",
+   "description": "Изяжте точките в лабиринта и бягайте от четирите призрака. Българската адаптация позволява избор на клавиши и игра със стрелките."
+  },
+  {
+   "id": "oborona",
+   "title": "Оборона города",
+   "category": "Игри",
+   "author": "Електрон-програма",
+   "source": "norayr",
+   "description": "Спрете вражеската атака над града: стрелките местят мерника, SPACE го фиксира. Имате 25 снаряда; след 5 попадения в града — капитулация."
+  },
+  {
+   "id": "planeta",
+   "title": "Планета",
+   "category": "Игри",
+   "author": "Львов программа, 1988",
+   "source": "norayr",
+   "description": "Бомбардирайте руините на изоставена планета (SPACE) и освободете място за кацане и зареждане с гориво. Три кораба, нов кораб на 1000 точки."
+  },
+  {
+   "id": "asteroidy",
+   "title": "Астероиды",
+   "category": "Игри",
+   "author": "Електрон-програма",
+   "source": "norayr",
+   "description": "Преведете звездолета през безкраен рой астероиди. Стрелки наляво/надясно — маневра, SPACE — напред. Старт с R."
+  },
+  {
+   "id": "spasitel",
+   "title": "Отважный спаситель",
+   "category": "Игри",
+   "author": "Електрон-програма",
+   "source": "norayr",
+   "description": "Спасете принцесата, отвлечена от злата маймуна, като прескачате търкалящите се бъчви. Стрелки — движение, SPACE — скок."
+  },
+  {
+   "id": "korabli",
+   "title": "Кораби",
+   "category": "Игри",
+   "author": "Електрон-програма",
+   "source": "norayr",
+   "description": "Стрелба по кораби. Z — наляво, X — надясно, SPACE — изстрел."
+  },
+  {
+   "id": "kegelban",
+   "title": "Кегельбан",
+   "category": "Игри",
+   "author": "Електрон-програма",
+   "source": "norayr",
+   "description": "Боулинг — съборете кеглите. В началото изберете скорост от 1 до 10."
+  },
+  {
+   "id": "sled",
+   "title": "След",
+   "category": "Игри",
+   "author": "Електрон-програма",
+   "source": "norayr",
+   "description": "Вашето зелено квадратче оставя жълта следа, компютърът — лилава. Не се блъскайте в следите и затворете противника. Три нива: След, Змея, Змея (усложнена)."
+  },
+  {
+   "id": "matematika",
+   "title": "Юный математик",
+   "category": "Обучение",
+   "author": "Електрон-програма, 1988",
+   "source": "norayr",
+   "description": "Занимателна математика — решавайте задачи в игрова форма."
+  },
+  {
+   "id": "strelyamura",
+   "title": "Стрелы Амура",
+   "category": "Игри",
+   "author": "Електрон-програма",
+   "source": "norayr",
+   "description": "Игра със стрелите на Амур. В началото пита дали искате инструкция (Д/Н)."
+  },
+  {
+   "id": "catcroad",
+   "title": "Коте на кръстопът",
+   "category": "Игри",
+   "author": "сп. „Компютър за вас“",
+   "source": "tzvetkov",
+   "run": "RUN",
+   "description": "Логическа игра за двама върху поле 5×5. Поставяйте фигури, така че линията да стигне първа до котето, или принудете противника да допре рамката."
+  },
+  {
+   "id": "ataka",
+   "title": "Атака",
+   "category": "Игри",
+   "author": "Венцислав Цветков",
+   "source": "tzvetkov",
+   "description": "Екшън игра от българския автор Венцислав Цветков."
+  },
+  {
+   "id": "chipove",
+   "title": "Чипове",
+   "category": "Игри",
+   "author": "",
+   "source": "tzvetkov",
+   "run": "RUN",
+   "description": "Българска игра. От менюто: 1 — игра, 2 — инструкция, 3 — звук."
+  },
+  {
+   "id": "labirint",
+   "title": "Лабиринт",
+   "category": "Игри",
+   "author": "",
+   "source": "tzvetkov",
+   "run": "RUN",
+   "description": "Игра в стил Pac-Man с нива, животи, време и рекорд."
+  },
+  {
+   "id": "mozaika",
+   "title": "Мозайка",
+   "category": "Игри",
+   "author": "Венцислав Цветков",
+   "source": "tzvetkov",
+   "description": "Подредете мозайката. Меню: инструкция, звук, игра, класиране."
+  },
+  {
+   "id": "dangerzone",
+   "title": "Danger Zone",
+   "category": "Игри",
+   "author": "",
+   "source": "tzvetkov",
+   "description": "Кратка графична игра на машинен език."
+  },
+  {
+   "id": "prikazka",
+   "title": "Приказка за тримата братя и златната ябълка",
+   "category": "Обучение",
+   "author": "",
+   "source": "tzvetkov",
+   "description": "Детска игра-приказка по българската народна приказка."
+  },
+  {
+   "id": "smiatanica",
+   "title": "Шарена смятаница",
+   "category": "Обучение",
+   "author": "",
+   "source": "tzvetkov",
+   "description": "Учебна програма по смятане за деца. В началото пита дали мониторът е цветен (Д/Н)."
+  },
+  {
+   "id": "tetris",
+   "title": "Тетрис",
+   "category": "Игри",
+   "author": "Борислав Захариев",
+   "source": "electron",
+   "description": "Тетрис от българския автор Борислав Захариев. U/O — наляво/надясно, I — завъртане, SPACE — пускане, 1 — следваща фигура."
+  },
+  {
+   "id": "poslednijhod",
+   "title": "Последний ход",
+   "category": "Касета „Електрон“",
+   "author": "В. Петрова",
+   "source": "electron",
+   "description": "Игра тип „Ним“ с човечета вместо кибритени клечки. Печели този, който вземе последното човече; Правец 8Д ви дава първия ход."
+  },
+  {
+   "id": "labirint-e",
+   "title": "Лабиринт (Електрон)",
+   "category": "Касета „Електрон“",
+   "author": "Електрон-програма",
+   "source": "electron",
+   "description": "Стигнете с фигурката до кръгчето горе вдясно. SPACE мести някои квадрати — но времето е малко!"
+  },
+  {
+   "id": "kasetmenu",
+   "title": "Меню на черната касета",
+   "category": "Касета „Електрон“",
+   "author": "Електрон-програма",
+   "source": "electron",
+   "description": "Началното меню на оригиналната касета на „Електрон“."
+  },
+  {
+   "id": "katalog2",
+   "title": "Каталог программ",
+   "category": "Касета „Електрон“",
+   "author": "Електрон-програма",
+   "source": "electron2",
+   "description": "Каталог на програмите за Правец 8Д: листинг, извеждане, редактор, четене и запис. Избор със стрелките и RETURN."
+  },
+  {
+   "id": "donkeyderby",
+   "title": "Donkey Derby",
+   "category": "Касета „Електрон“",
+   "author": "",
+   "source": "electron2",
+   "description": "Залагания на конни надбягвания: всеки играч започва със 100 лири и залага на един от 7 коня."
+  },
+  {
+   "id": "mushroom",
+   "title": "Mushroom Mania",
+   "category": "Касета „Електрон“",
+   "author": "Arcadia Software, 1983",
+   "source": "electron2",
+   "description": "Аркадна стрелба сред гъбите. Стрелки — движение, SPACE — огън; 1 или 2 играчи."
+  },
+  {
+   "id": "tank",
+   "title": "Танковая битва",
+   "category": "Касета „Електрон“",
+   "author": "Електрон-програма",
+   "source": "electron2",
+   "description": "Танкова битка."
+  },
+  {
+   "id": "golovolomka",
+   "title": "Головоломка",
+   "category": "Касета „Електрон“",
+   "author": "Електрон-програма, 1989; адаптация Анна Яковенко",
+   "source": "electron2",
+   "description": "Логическа главоблъсканица. В началото пита дали искате инструкция (Д/Н)."
+  },
+  {
+   "id": "hopper",
+   "title": "Hopper",
+   "category": "Касета „Електрон“",
+   "author": "",
+   "source": "electron2",
+   "description": "Преведете жабата през пътя и реката. В началото изберете звук: 1 — без, 2 — тих, 3 — силен."
+  },
+  {
+   "id": "sorokonozhka",
+   "title": "Сороконожка",
+   "category": "Касета „Електрон“",
+   "author": "Електрон-програма",
+   "source": "electron2",
+   "description": "Управлявайте стоножката със стрелките и събирайте наградите — игра тип „змия“."
+  },
+  {
+   "id": "ultimazone",
+   "title": "Ultima Zone",
+   "category": "Касета „Електрон“",
+   "author": "Andy Green, Tansoft, 1983",
+   "source": "electron2",
+   "description": "Космическа стрелба. SPACE — влизане в Ultima Zone; клавишите за движение, огън и щит са показани на екрана."
+  },
+  {
+   "id": "lunarmission",
+   "title": "Lunar Mission",
+   "category": "Нови игри",
+   "author": "raxiss, 2020",
+   "source": "raxiss",
+   "description": "Приземете лунния модул внимателно и плавно. Управление със стрелките, C — случаен цвят."
+  },
+  {
+   "id": "flappy",
+   "title": "Flappy Oric",
+   "category": "Нови игри",
+   "author": "raxiss, 2020",
+   "source": "raxiss",
+   "description": "Летете между тръбите в стил Flappy Bird."
+  },
+  {
+   "id": "p15",
+   "title": "Fifteen Puzzle",
+   "category": "Нови игри",
+   "author": "raxiss, 2020",
+   "source": "raxiss",
+   "description": "Пъзелът „15“ — подредете плочките. Изберете пъзел 1–4."
+  },
+  {
+   "id": "chess",
+   "title": "cc65 Chess",
+   "category": "Нови игри",
+   "author": "raxiss, 2020",
+   "source": "raxiss",
+   "description": "Шах срещу компютъра. След заглавния екран натиснете клавиш — играта се дозарежда от касетата."
+  },
+  {
+   "id": "treasure",
+   "title": "Treasure",
+   "category": "Нови игри",
+   "author": "raxiss, 2020",
+   "source": "raxiss",
+   "description": "Търсене на съкровище. Управление със стрелките."
+  },
+  {
+   "id": "swiss16",
+   "title": "Swiss16 демо",
+   "category": "Нови игри",
+   "author": "raxiss, 2020",
+   "source": "raxiss",
+   "description": "Демо на SWEET16 на Возняк, пренесен за Правец 8Д: цветове, hires, лабиринт и др."
+  },
+  {
+   "id": "tyrsach",
+   "title": "Търсач — асемблер/дизасемблер",
+   "category": "Програми",
+   "author": "Димитър Борисов",
+   "source": "tzvetkov",
+   "run": "RUN",
+   "description": "Дизасемблер, преглед на паметта, двоични числа, запис на байтове и низове, моментален асемблер. Всички числа са шестнайсетични."
+  },
+  {
+   "id": "paint",
+   "title": "Команда PAINT",
+   "category": "Програми",
+   "author": "",
+   "source": "software",
+   "run": "RUN",
+   "description": "Добавя в BASIC команда PAINT (или !) за запълване на области, с пример."
+  },
+  {
+   "id": "screensaver",
+   "title": "Screen Saver",
+   "category": "Програми",
+   "author": "",
+   "source": "tzvetkov",
+   "description": "Скрийнсейвър на машинен език; пита за начален адрес."
+  },
+  {
+   "id": "mirea2",
+   "title": "MIREA2 — телевизионен тест",
+   "category": "Програми",
+   "author": "Godfroy Tony, 1985",
+   "source": "software",
+   "run": "RUN",
+   "description": "Тестовият образ на френската телевизия („Mire“), нарисуван на Oric/Правец."
+  },
+  {
+   "id": "animacia",
+   "title": "Анимация",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "Анимация с потребителски знаци: човече тича по екрана. Добър пример за предефиниране на знаци с POKE.",
+   "run": "RUN"
+  },
+  {
+   "id": "antiisda",
+   "title": "AntiISDA Warrior",
+   "category": "Нови игри",
+   "author": "Венцислав Цветков",
+   "source": "hirudov",
+   "description": "Игра от 1 KB: стреляйте със SPACE, целете се със SHIFT. Програмата е за Орик Атмос и английският текст с малки букви излиза на кирилица — така е и на истинския Правец 8Д."
+  },
+  {
+   "id": "antiisda2",
+   "title": "AntiISDA Warrior 2",
+   "category": "Нови игри",
+   "author": "Венцислав Цветков",
+   "source": "hirudov",
+   "description": "Продължение на AntiISDA Warrior с HIRES графика. Програмата е за Орик Атмос и английският текст с малки букви излиза на кирилица — така е и на истинския Правец 8Д."
+  },
+  {
+   "id": "asmbasic",
+   "title": "Асемблер-бейсик",
+   "category": "Програми",
+   "author": "П. Казаков, М. Ефендулов",
+   "source": "hirudov",
+   "description": "Превръща област от паметта в бейсик програма с DATA редове. Команда: !M XXXX,YYYY,ZZ (начало, край, брой данни на ред, шестнайсетично)."
+  },
+  {
+   "id": "basichelper",
+   "title": "Универсален инструмент",
+   "category": "Програми",
+   "author": "Борислав Захариев",
+   "source": "hirudov",
+   "description": "Помощна програма за бейсик: !R преномерира, !D изтрива редове, !V търси променлива, !: търси служебна дума, !C компресира, !N възстановява след NEW. !! — помощ."
+  },
+  {
+   "id": "basichelperadd",
+   "title": "Добавка към „Универсален инструмент“",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "Добавка към „Универсален инструмент“: проследява преходите GOTO, GOSUB, THEN, ELSE, ON и показва къде са RETURN-ите. Зарежда се след „Универсален инструмент“."
+  },
+  {
+   "id": "bigtext",
+   "title": "Big Text",
+   "category": "Програми",
+   "author": "Венцислав Цветков",
+   "source": "hirudov",
+   "description": "Изписва текст с огромни букви на целия екран.",
+   "run": "RUN"
+  },
+  {
+   "id": "binaryshow",
+   "title": "Двоично извеждане",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "Показва паметта в двоичен вид. Добавя команда !B; въведете шестнайсетичен адрес, SPACE — пауза, RETURN — край, \\ — изход.",
+   "run": "RUN"
+  },
+  {
+   "id": "bowling",
+   "title": "Bowling Master",
+   "category": "Нови игри",
+   "author": "Венцислав Цветков",
+   "source": "hirudov",
+   "description": "Боулинг с треперещи ръце: SPACE хвърля топката. Игра от 1 KB."
+  },
+  {
+   "id": "boxworld",
+   "title": "BoxWorld",
+   "category": "Нови игри",
+   "author": "Stephane Geley, Венцислав Цветков",
+   "source": "hirudov",
+   "description": "Сокобан: бутайте кутиите до местата им, 99 нива, ESC — започване на нивото отначало. Стрелки — движение. Програмата е за Орик Атмос и английският текст с малки букви излиза на кирилица — така е и на истинския Правец 8Д."
+  },
+  {
+   "id": "breakoric",
+   "title": "BreakOric 1K",
+   "category": "Нови игри",
+   "author": "Венцислав Цветков",
+   "source": "hirudov",
+   "description": "Разбиване на тухли в 1 KB. SPACE — старт, после изберете клавишите и потвърдете с RETURN. Програмата е за Орик Атмос и английският текст с малки букви излиза на кирилица — така е и на истинския Правец 8Д."
+  },
+  {
+   "id": "cherveiche",
+   "title": "Червейче",
+   "category": "Игри",
+   "author": "",
+   "source": "hirudov",
+   "description": "Червейчето яде комари (1 т.), мухи (5 т., лекуват) и бръмбари (10 т., но са отровни). Управление: I, J, K, M."
+  },
+  {
+   "id": "clock",
+   "title": "Часовник",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "Часовник в горния десен ъгъл на екрана, докато пишете на бейсик.",
+   "run": "RUN"
+  },
+  {
+   "id": "functionkeys",
+   "title": "Функционални клавиши",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "Задава ключова дума на всяка буква A–Z (ASC(, CSAVE, CLOAD, DATA…) за бързо въвеждане; списъкът може да се променя. Създава машинна програма на #9000, която се стартира с CALL#9000.",
+   "run": "RUN"
+  },
+  {
+   "id": "getron",
+   "title": "GETRON",
+   "category": "Програми",
+   "author": "Венцислав Цветков",
+   "source": "hirudov",
+   "description": "Като TRON, но номерът на изпълнявания ред се показва на горния ред на екрана. Заема #7545–#76CD, затова не работи заедно с 8D-DOS.",
+   "run": "RUN"
+  },
+  {
+   "id": "hiresmove",
+   "title": "Движение в HIRES",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "Демонстрация на плавно движение на картинка в режим HIRES."
+  },
+  {
+   "id": "ht21",
+   "title": "HT21",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "HIRES-TEXT без изтриване: машинна програма на #400, която превключва между текст и HIRES, без да изтрива екрана.",
+   "run": "RUN"
+  },
+  {
+   "id": "kompresor",
+   "title": "Компресор",
+   "category": "Програми",
+   "author": "Пламен Казаков, 1988",
+   "source": "hirudov",
+   "description": "Сгъстява и разгъва HIRES картини в паметта. Команди: !C XXXX,YYYY,ZZZZ — сгъстяване, !E — разгъване."
+  },
+  {
+   "id": "lakomata",
+   "title": "Лакомата змия",
+   "category": "Игри",
+   "author": "",
+   "source": "hirudov",
+   "description": "Класическа змия: яжте и растете, без да се ударите."
+  },
+  {
+   "id": "matematika2",
+   "title": "Математика",
+   "category": "Обучение",
+   "author": "",
+   "source": "hirudov",
+   "description": "Обучаваща програма по математика: задачи за смятане с проверка на отговора."
+  },
+  {
+   "id": "meri",
+   "title": "Мери",
+   "category": "Игри",
+   "author": "инж. Г. А. Владимиров",
+   "source": "hirudov",
+   "description": "Съберете пакетите в 4-етажната сграда, бягайки от двата робота. K — надясно, M — наляво, SPACE — качване, слизане и копаене на дупка."
+  },
+  {
+   "id": "monitor",
+   "title": "Монитор",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "Системният монитор от Правец-82, пренесен за 8Д, с миниасемблер. Разглеждане и промяна на паметта, дизасемблиране, изпълнение. Заема #9000–#97FF."
+  },
+  {
+   "id": "musketari",
+   "title": "Мускетари",
+   "category": "Игри",
+   "author": "",
+   "source": "hirudov",
+   "description": "Логическа игра, публикувана в списание „Компютър за вас“."
+  },
+  {
+   "id": "niamavreme",
+   "title": "Няма време!",
+   "category": "Игри",
+   "author": "",
+   "source": "hirudov",
+   "description": "Игра срещу часовника: съберете колкото може повече точки, преди времето да свърши."
+  },
+  {
+   "id": "scroll",
+   "title": "Скролиране на страници",
+   "category": "Програми",
+   "author": "",
+   "source": "hirudov",
+   "description": "Машинна подпрограма на #400 за плъзгане (скролиране) на текста на екрана, въведена с DATA редове.",
+   "run": "RUN"
+  },
+  {
+   "id": "tetris2",
+   "title": "Тетрис (по-голяма версия)",
+   "category": "Игри",
+   "author": "",
+   "source": "hirudov",
+   "description": "Цветен Тетрис с нива 0–15, класиране и настройка на клавишите (U/O — наляво/надясно, I — завъртане, SPACE — пускане)."
+  },
+  {
+   "id": "trihex",
+   "title": "Trihex",
+   "category": "Нови игри",
+   "author": "Венцислав Цветков",
+   "source": "hirudov",
+   "description": "ТРИХЕКС — логическа игра с триъгълни полета, с инструкция на български."
+  },
+  {
+   "id": "walldefence",
+   "title": "Wall Defence",
+   "category": "Нови игри",
+   "author": "Венцислав Цветков",
+   "source": "hirudov",
+   "description": "Рицар защитава крепостта от орките. Стрелки — движение, Z — взима камък (в центъра и краищата), SPACE — хвърля. Игра от 1 KB. Програмата е за Орик Атмос и английският текст с малки букви излиза на кирилица — така е и на истинския Правец 8Д.",
+   "run": "RUN"
+  },
+  {
+   "id": "dos130",
+   "type": "disk",
+   "title": "8D DOS 1.30",
+   "category": "Дискети",
+   "author": "",
+   "source": "greenhamr",
+   "description": "Дискова операционна система за Правец 8Д, версия 1.30. Команди: DIR, LOAD, SAVE, DELETE, RENAME, INIT, TYPE, MAP… Дискетата е празна (507 свободни сектора) — запишете своите програми със SAVE ИМЕ."
+  },
+  {
+   "id": "dos100",
+   "type": "disk",
+   "title": "8D DOS 1.0",
+   "category": "Дискети",
+   "author": "",
+   "source": "greenhamr",
+   "description": "Първата версия на 8D DOS. Празна системна дискета: DIR показва съдържанието, SAVE/LOAD записват и четат програми."
+  },
+  {
+   "id": "rdos231",
+   "type": "disk",
+   "title": "8D RDOS 2.31",
+   "category": "Дискети",
+   "author": "",
+   "source": "greenhamr",
+   "description": "RDOS 2.31 — по-нова версия на дисковата система. Празна системна дискета."
+  },
+  {
+   "id": "rdos210",
+   "type": "disk",
+   "title": "8D RAM-DOS 2.10",
+   "category": "Дискети",
+   "author": "",
+   "source": "greenhamr",
+   "description": "RAM-DOS 2.10 — вариант на 8D DOS. Празна системна дискета."
+  },
+  {
+   "id": "bobyramdos",
+   "type": "disk",
+   "title": "BOBY RAM-DOS — системни програми",
+   "category": "Дискети",
+   "author": "Борислав Захариев и др.",
+   "source": "sofiaprint",
+   "cmd": "DIR",
+   "description": "Работна дискета с 17 програми: FOBUS 1.0 (телефонен указател), FIXER (дисков мениджър), COPY (копиране и проверка на дискети), текстов редактор, редактор на знаци, асемблер-бейсик, монитори, релокатор, клавиатурен драйвер и „DOS HELP INFORMATIONS“ — пълното ръководство на ДОС-8Д. Пускане: -ИМЕ (напр. -FOBUS 1.0, -FIXER, -COPY)."
+  },
+  {
+   "id": "bigmac",
+   "type": "disk",
+   "drive": "B",
+   "title": "Big Mac асемблер и Electric Duet",
+   "category": "Дискети",
+   "author": "",
+   "source": "sofiaprint",
+   "cmd": "DIR2",
+   "description": "Втора дискета на асемблера: BIG MAC (Merlin), монитори за различни адреси, примерни сорсове и „Електронен дует за Правец-8Д“ — двугласна музика. Слага се в устройство B: заедно с 8D DOS 1.30 в A:. Пускане: -EL.DUET,D2."
+  },
+  {
+   "id": "hirudov-igri",
+   "type": "disk",
+   "title": "Игри от hirudov.com на дискета",
+   "category": "Дискети",
+   "author": "събрани от Венцислав Цветков",
+   "source": "hirudov",
+   "cmd": "-MENU",
+   "description": "15 игри на една дискета с 8D-DOS: AntiISDA Warrior 1 и 2, Bowling Master, BoxWorld, BreakOric 1K, Червейче, Лакомата змия, Математика, Мери, Мускетари, Няма време, Тетрис, Трихекс, Wall Defence. Отваря се Disk Menu: натиснете буквата пред играта. Дискетата е записана в емулатора с CLOAD и SAVE, както би станало на истинския компютър."
+  },
+  {
+   "id": "hirudov-programi",
+   "type": "disk",
+   "title": "Помощни програми от hirudov.com на дискета",
+   "category": "Дискети",
+   "author": "събрани от Венцислав Цветков",
+   "source": "hirudov",
+   "cmd": "-MENU",
+   "description": "13 програми с Disk Menu: Монитор, Универсален инструмент и добавката към него, Асемблер-бейсик, Компресор, Двоично извеждане, Функционални клавиши, Big Text, Часовник, Анимация, HIRES Move, HIRES-Text, Скрол на страници. Натиснете буквата пред програмата."
+  },
+  {
+   "id": "elduet",
+   "type": "disk",
+   "title": "Електронен дует — 49 мелодии",
+   "category": "Дискети",
+   "author": "плейър за Правец-8Д, мелодии от Правец-82; събрани от Венцислав Цветков",
+   "source": "hirudov",
+   "cmd": "-MENU",
+   "description": "Двугласна музика на AY-3-8912: Бетовен, Бах (инвенции, фуги), The Entertainer, Star Wars, Star Trek, коледни песни и още — 49 мелодии с меню. Въведете номер и RETURN; задръжте RETURN, за да спрете мелодията."
+  },
+  {
+   "id": "govor",
+   "title": "Говор — говореща програма",
+   "category": "Програми",
+   "author": "Борислав Захариев",
+   "source": "govor",
+   "description": "Говореща програма от Борислав Захариев, първоначално за Правец 82, пренесена за Правец 8Д с екран като на govor.app: говори през звуковия чип със звуците от оригиналната дискета. Напишете текст в полето &\"ТЕКСТ\" (кирилица по подразбиране, МК сменя латиница/кирилица) и натиснете RETURN. Стрелките ← → местят плъзгача за скорост (1 = бързо/високо, 9 = бавно/ниско), ↑ ↓ избират проба. Цифрите и + - = . * се изговарят като думи, / и : правят следващата буква по-висока или по-ниска. Включете звука."
+  },
+  {
+   "id": "govor-disk",
+   "type": "disk",
+   "title": "Говор на дискета",
+   "category": "Дискети",
+   "author": "Борислав Захариев",
+   "source": "govor",
+   "cmd": "-GOVOR",
+   "description": "Същата говореща програма на дискета с 8D-DOS: GOVOR (бейсик) зарежда машинния код GOVORKOD от дискетата. говори през звуковия чип със звуците от оригиналната дискета. Напишете текст в полето &\"ТЕКСТ\" (кирилица по подразбиране, МК сменя латиница/кирилица) и натиснете RETURN. Стрелките ← → местят плъзгача за скорост (1 = бързо/високо, 9 = бавно/ниско), ↑ ↓ избират проба. Цифрите и + - = . * се изговарят като думи, / и : правят следващата буква по-висока или по-ниска. Включете звука."
+  }
+ ]
+}

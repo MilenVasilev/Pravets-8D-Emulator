@@ -1,0 +1,37 @@
+# AI assistants and agent tooling
+.claude/
+.claude-*/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.aider*
+.continue/
+.copilot/
+.github/copilot-instructions.md
+.codeium/
+.tabnine/
+.gemini/
+GEMINI.md
+AGENTS.md
+.agent/
+.agents/
+.antigravity/
+.idx/
+*.ai-session*
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# local tools
+node_modules/
+__pycache__/
+*.pyc

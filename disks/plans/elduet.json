@@ -1,0 +1,283 @@
+{
+ "title": "ELEKTRONEN DUET",
+ "files": [
+  {
+   "basic": [
+    "10 POKE#26A,10:PAPER0:INK3:CLS:DIM N$(49)",
+    "15 FOR I=0 TO 13:READ A:POKE #BFE0+I,A:NEXT",
+    "20 FOR I=1 TO 49:READ N$(I):NEXT",
+    "30 CLS",
+    "40 FOR I=1 TO 49:X=1:Y=I-1:IF I>25 THEN X=21:Y=I-26",
+    "50 PLOT X,Y,RIGHT$(STR$(I),2)+\" \"+N$(I):NEXT",
+    "55 PLOT 22,24,\"ЕЛЕКТРОНЕН ДУЕТ\"",
+    "60 PLOT 1,26,\"НОМЕР НА МЕЛОДИЯ (0=КРАЙ):    \":A$=\"\"",
+    "62 GET K$:IF K$=CHR$(13) THEN 70",
+    "64 IF K$=CHR$(127) THEN A$=\"\"",
+    "66 IF K$>=\"0\" AND K$<=\"9\" AND LEN(A$)<2 THEN A$=A$+K$",
+    "68 PLOT 28,26,A$+\"  \":GOTO 62",
+    "70 IF A$=\"\" THEN 60",
+    "72 N=VAL(A$):IF N=0 THEN PAPER7:INK0:CLS:END",
+    "80 IF N<1 OR N>49 THEN 60",
+    "90 CLS:PLOT 6,10,\"СВИРИ: \"+N$(N):PLOT 6,13,\"RETURN - СПИРА\"",
+    "100 LPRINT CHR$(2)\"LOAD \"N$(N)",
+    "110 CALL#BFE0:GOTO 30",
+    "190 DATA 120,173,0,3,41,248,9,7,141,0,3,76,2,32",
+    "200 DATA AIR,ALAN,ALLE JAHRE,BEETHOVEN 5,BLONDINE,BOURREE 1,BOURREE 2",
+    "210 DATA BRAZIL,BRIANS SONG,CHARLIE,CHRISTMAS,COLOUR MY WORLD,CORVUS",
+    "220 DATA ELIZE,ENCOUNTERS,FLASH,FLASH3,FUCHS AND GANS,FUGHETTA",
+    "230 DATA FUGUE 1,GAUDEAMUS,GOD REST YE,GRAVE,INSP,INVENTION 1",
+    "240 DATA INVENTION 10,INVENTION 4,INVENTION 8,JESU JOY,JUPITER",
+    "250 DATA JUPITER 2,MENUET 1,MERGE DAW,MICROWAVE,MUSETTE 1,OL,OVERTURE",
+    "260 DATA PRELUDE,PROMENADE,ROCK N ROLL,SONATA,STAR TREK,STAR WARS",
+    "270 DATA STAR TREK II,SWEET HOME,THE ENTERTAINER,WEIHNACHTSBAUM",
+    "280 DATA WONDERFUL TIME,YETI"
+   ],
+   "name": "MENU"
+  },
+  {
+   "tap": "disks/src/elduet/Air.tap",
+   "block": 1,
+   "name": "AIR"
+  },
+  {
+   "tap": "disks/src/elduet/Alan.tap",
+   "block": 1,
+   "name": "ALAN"
+  },
+  {
+   "tap": "disks/src/elduet/Alle_Jahre.tap",
+   "block": 1,
+   "name": "ALLE JAHRE"
+  },
+  {
+   "tap": "disks/src/elduet/Beethovens_Fifth.tap",
+   "block": 1,
+   "name": "BEETHOVEN 5"
+  },
+  {
+   "tap": "disks/src/elduet/Blondine.tap",
+   "block": 1,
+   "name": "BLONDINE"
+  },
+  {
+   "tap": "disks/src/elduet/Bourree_1.tap",
+   "block": 1,
+   "name": "BOURREE 1"
+  },
+  {
+   "tap": "disks/src/elduet/Bourree_2.tap",
+   "block": 1,
+   "name": "BOURREE 2"
+  },
+  {
+   "tap": "disks/src/elduet/Brazil.tap",
+   "block": 1,
+   "name": "BRAZIL"
+  },
+  {
+   "tap": "disks/src/elduet/Brians_Song.tap",
+   "block": 1,
+   "name": "BRIANS SONG"
+  },
+  {
+   "tap": "disks/src/elduet/Charlie.tap",
+   "block": 1,
+   "name": "CHARLIE"
+  },
+  {
+   "tap": "disks/src/elduet/Christmas.tap",
+   "block": 1,
+   "name": "CHRISTMAS"
+  },
+  {
+   "tap": "disks/src/elduet/Colour_My_World.tap",
+   "block": 1,
+   "name": "COLOUR MY WORLD"
+  },
+  {
+   "tap": "disks/src/elduet/Corvus.tap",
+   "block": 1,
+   "name": "CORVUS"
+  },
+  {
+   "tap": "disks/src/elduet/Elize.tap",
+   "block": 1,
+   "name": "ELIZE"
+  },
+  {
+   "tap": "disks/src/elduet/Encounters.tap",
+   "block": 1,
+   "name": "ENCOUNTERS"
+  },
+  {
+   "tap": "disks/src/elduet/Flash.tap",
+   "block": 1,
+   "name": "FLASH"
+  },
+  {
+   "tap": "disks/src/elduet/Flash3.tap",
+   "block": 1,
+   "name": "FLASH3"
+  },
+  {
+   "tap": "disks/src/elduet/Fuchs_And_Gans.tap",
+   "block": 1,
+   "name": "FUCHS AND GANS"
+  },
+  {
+   "tap": "disks/src/elduet/Fughetta.tap",
+   "block": 1,
+   "name": "FUGHETTA"
+  },
+  {
+   "tap": "disks/src/elduet/Fugue_1.tap",
+   "block": 1,
+   "name": "FUGUE 1"
+  },
+  {
+   "tap": "disks/src/elduet/Gaudeamus.tap",
+   "block": 1,
+   "name": "GAUDEAMUS"
+  },
+  {
+   "tap": "disks/src/elduet/God_Rest_Ye.tap",
+   "block": 1,
+   "name": "GOD REST YE"
+  },
+  {
+   "tap": "disks/src/elduet/Grave.tap",
+   "block": 1,
+   "name": "GRAVE"
+  },
+  {
+   "tap": "disks/src/elduet/Insp.tap",
+   "block": 1,
+   "name": "INSP"
+  },
+  {
+   "tap": "disks/src/elduet/Invention_1.tap",
+   "block": 1,
+   "name": "INVENTION 1"
+  },
+  {
+   "tap": "disks/src/elduet/Invention_10.tap",
+   "block": 1,
+   "name": "INVENTION 10"
+  },
+  {
+   "tap": "disks/src/elduet/Invention_4.tap",
+   "block": 1,
+   "name": "INVENTION 4"
+  },
+  {
+   "tap": "disks/src/elduet/Invention_8.tap",
+   "block": 1,
+   "name": "INVENTION 8"
+  },
+  {
+   "tap": "disks/src/elduet/Jesu_Joy.tap",
+   "block": 1,
+   "name": "JESU JOY"
+  },
+  {
+   "tap": "disks/src/elduet/Jupiter.tap",
+   "block": 1,
+   "name": "JUPITER"
+  },
+  {
+   "tap": "disks/src/elduet/Jupiter_2.tap",
+   "block": 1,
+   "name": "JUPITER 2"
+  },
+  {
+   "tap": "disks/src/elduet/Menuet_1.tap",
+   "block": 1,
+   "name": "MENUET 1"
+  },
+  {
+   "tap": "disks/src/elduet/Merge_Daw.tap",
+   "block": 1,
+   "name": "MERGE DAW"
+  },
+  {
+   "tap": "disks/src/elduet/Microwave.tap",
+   "block": 1,
+   "name": "MICROWAVE"
+  },
+  {
+   "tap": "disks/src/elduet/Musette_1.tap",
+   "block": 1,
+   "name": "MUSETTE 1"
+  },
+  {
+   "tap": "disks/src/elduet/Ol.tap",
+   "block": 1,
+   "name": "OL"
+  },
+  {
+   "tap": "disks/src/elduet/Overture.tap",
+   "block": 1,
+   "name": "OVERTURE"
+  },
+  {
+   "tap": "disks/src/elduet/Prelude.tap",
+   "block": 1,
+   "name": "PRELUDE"
+  },
+  {
+   "tap": "disks/src/elduet/Promenade.tap",
+   "block": 1,
+   "name": "PROMENADE"
+  },
+  {
+   "tap": "disks/src/elduet/Rock'n'Roll.tap",
+   "block": 1,
+   "name": "ROCK N ROLL"
+  },
+  {
+   "tap": "disks/src/elduet/Sonata.tap",
+   "block": 1,
+   "name": "SONATA"
+  },
+  {
+   "tap": "disks/src/elduet/Star_Trek.tap",
+   "block": 1,
+   "name": "STAR TREK"
+  },
+  {
+   "tap": "disks/src/elduet/Star_Wars.tap",
+   "block": 1,
+   "name": "STAR WARS"
+  },
+  {
+   "tap": "disks/src/elduet/StarTrek.tap",
+   "block": 1,
+   "name": "STAR TREK II"
+  },
+  {
+   "tap": "disks/src/elduet/Sweet_Home.tap",
+   "block": 1,
+   "name": "SWEET HOME"
+  },
+  {
+   "tap": "disks/src/elduet/The_Entertainer.tap",
+   "block": 1,
+   "name": "THE ENTERTAINER"
+  },
+  {
+   "tap": "disks/src/elduet/Weihnachtsbaum.tap",
+   "block": 1,
+   "name": "WEIHNACHTSBAUM"
+  },
+  {
+   "tap": "disks/src/elduet/Wonderful_Time.tap",
+   "block": 1,
+   "name": "WONDERFUL TIME"
+  },
+  {
+   "tap": "disks/src/elduet/Yeti.tap",
+   "block": 1,
+   "name": "YETI"
+  }
+ ]
+}

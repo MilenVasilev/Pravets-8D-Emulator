@@ -1,0 +1,5 @@
+{ "title": "Говор",
+  "files": [
+    { "tap": "software/govor.tap", "block": 0, "name": "GOVOR", "patch": ["10 LPRINT CHR$(2)\"LOAD GOVORKOD\""] },
+    { "tap": "software/govor.tap", "block": 1, "name": "GOVORKOD" }
+  ] }

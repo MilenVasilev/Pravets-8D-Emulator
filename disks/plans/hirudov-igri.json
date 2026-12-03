@@ -1,0 +1,85 @@
+{
+ "title": "IGRI",
+ "files": [
+  {
+   "tap": "disks/src/diskmenu.tap",
+   "name": "MENU",
+   "patch": [
+    "15 FOR I=0 TO 14:READ A:POKE #BFE0+I,A:NEXT",
+    "250 PAPER7:INK0:LPRINT CHR$(2)\"-\"N$;:CALL #BFE0",
+    "270 DATA 169,0,141,241,2,169,13,32,62,2,169,10,76,62,2"
+   ]
+  },
+  {
+   "tap": "software/antiisda.tap",
+   "name": "ANTIISDA"
+  },
+  {
+   "tap": "software/antiisda2.tap",
+   "block": 0,
+   "name": "ANTIISDA 2",
+   "patch": [
+    "0 R=12:W=222:V=33:B=34:T=39:GOSUB 30000",
+    "30000 LPRINT CHR$(2)\"LOAD AISDA2.1\":LPRINT CHR$(2)\"LOAD AISDA2.2\":RETURN"
+   ]
+  },
+  {
+   "tap": "software/antiisda2.tap",
+   "block": 1,
+   "name": "AISDA2.1"
+  },
+  {
+   "tap": "software/antiisda2.tap",
+   "block": 2,
+   "name": "AISDA2.2"
+  },
+  {
+   "tap": "software/bowling.tap",
+   "name": "BOWLING MASTER"
+  },
+  {
+   "tap": "software/boxworld.tap",
+   "name": "BOXWORLD"
+  },
+  {
+   "tap": "software/breakoric.tap",
+   "name": "BREAKORIC 1K"
+  },
+  {
+   "tap": "software/cherveiche.tap",
+   "name": "CHERVEICHE"
+  },
+  {
+   "tap": "software/lakomata.tap",
+   "name": "LAKOMATA ZMIA"
+  },
+  {
+   "tap": "software/matematika2.tap",
+   "name": "MATEMATIKA"
+  },
+  {
+   "tap": "software/meri.tap",
+   "name": "MERI"
+  },
+  {
+   "tap": "software/musketari.tap",
+   "name": "MUSKETARI"
+  },
+  {
+   "tap": "software/niamavreme.tap",
+   "name": "NIAMA VREME"
+  },
+  {
+   "tap": "software/tetris2.tap",
+   "name": "TETRIS"
+  },
+  {
+   "tap": "software/trihex.tap",
+   "name": "TRIHEX"
+  },
+  {
+   "tap": "software/walldefence.tap",
+   "name": "WALL DEFENCE"
+  }
+ ]
+}

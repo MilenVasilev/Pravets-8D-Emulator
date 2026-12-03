@@ -1,0 +1,99 @@
+First original bulgarian text. English text below.
+
+                           ЕЛЕКТРОНЕН ДУЕТ
+
+
+  Навярно сте слушали електронния дует за Правец-82. Наистина  звученето не е
+Hi-Fi, но пък мелодиите са подбрани сполучливо и просвирването им предизвиква
+възхищение.  Тук  предлагам  програма,  която интерпретира нотните файлове от
+Правец-82 за музикалния процесор на Правец-8Д.  Необходимо е само прехвърляне
+на файла на съответната мелодия от Правец-82 на Правец-8Д  от  начален  адрес
+#2000. Прехвърлянето може да стане или с контролер за  паралелен  обмен между
+Правец-82 и Правец-8Д, или като се набере на ръка  (мелодиите  са от  няколко
+десетки до  няколкостотин  байта).  Възможно  е  да  се  разработи  съответен
+редактор  и  с него  да се създават  нови  мелодии.  Може  да  се  ползува  и
+редакторът на електронния дует за Правец-82,  но  ще се налага прехвърляне на
+данните.
+
+  Структурата  на  самия нотен файл е следната: за  всяка  двойка  тонове  са
+отделени три байта, като  в първия байт е записано времетраенето на тоновете,
+а  във  втория и третия байт -  техните  височини.  Съответствието  число-тон
+можете да  видите в редактора на електронния дует или да ползвате стойностите
+от широко разпространената свиреща програма на Джемисън-Келнер. Стойността на
+първия байт трябва да е в обхвата от 2 до 255.  Ако тя е нула,  означава край
+на файла; ако е единица, стойностите на  следващите  два  байта  вече  не  са
+височини на тонове, а амплитуди за първи и втори глас. Всъщност при Правец-82
+интерпретацията на тези стойности не е точно амплитуди, а нещо като тембър на
+звучене, но въпреки това звученето при Правец-8Д  е  по-добро.  Първи глас се
+просвирва на първи канал на музикалния процесор.Понеже гласовете на мелодиите
+са два, а каналите - три,първият глас се просвирва и на втори канал в унисон.
+Унисонът  се  постига  с незначително (с 1) отместване на оригиналния тон. За
+втория глас на мелодията е предвиден третият канал на музикалния процесор.
+
+  Програмата е написана на асемблер и за по-пълното и  разбиране  публикуваме
+листинг на изходния и текст. По-удобно е  зареждането и в паметта на домашния
+компютър да стане с оператор DATA чрез програмата на BASIC.  След това можете
+да я запишете на касета с командата:
+
+CSAVE "DUET",A#400,E#4C2
+
+  На адрес #400 се  записва темпото на свирене (от 1 до 50). Нормалното темпо
+е 7-8.  На адрес  #401 се записва октавата  (относителната),  в  която  става
+просвирването.  Нормалните стойности са 1 и 2. По-малките стойности отговарят
+на по-висока октава.  Началото на програмата е от адрес #402.  Извикването  и
+става с CALL #402  от  Бейсик  или с JSR #402  от  програма на асемблер.  При
+необходимост за прекъсване  на  просвирването от  клавиатурата  трябва да  се
+натисне F1 или RETURN а най-добре и двата клавиша заедно.
+  За да промените местоположението на нотния файл,  е необходимо  да запишете
+младшия байт на началния адрес на файла на адрес #40F, старшия на адрес #413.
+След промяната трябва да запишете програмата на касета.
+
+
+
+                           ELECTRIC   DUET
+
+
+  Probably you have listened to the Electric  duet on  Apple II.  Indeed  the
+sound is not Hi-Fi, but the melodies are choosen  felicitous and their replay
+provoces admiration. Here I offer you program  which interprets the notefiles
+from Apple II for the music processor of Oric. Only needed is transfer of the
+file of the according melody  from  Apple II to the  Oric  with start address
+#2000. The transfer can be done either with  controller for parallel exchange
+between Apple II and Oric, or by typing  by  hand (the melodies are long from
+several tents to  several  hundreds  of  bytes).  It  is  possible to develop
+adequate  editor  and  with  it to create new melodies.  Also can be used the
+editor of Electric duet for Apple II,  but it will need transfer of the data.
+
+  Structure of the note file itself is the following: for every pair of tones
+are isolated three bytes,while in the first byte is written the lenght of the
+tones, and in the second and third byte - their pitch. The accordance number-
+tone  you  can  seen  in the editor of the electric duet or to use the values
+from  the   widespread replayer program of  Jameson-Kelner.  The value of the
+first byte must be in the range from 2 to 255. If it is zero,  this means end
+of the file;if it is one, the values of the next two bytes now aren't pitches
+of tones, but amplitudes for first and second voice.  In fact on the Apple II
+the interpretation of these values isn't  exactly  amplitudes,  but something
+like timbre of sonority,  nevertheless  the  sonority on the Oric is  better.
+First voice is replayed on the first channels of the music processor. Because
+the voices of the melodies are two, and the channels - three, the first voice
+is replayed also on the second channels in unison. The sound is achieved with
+insignificant  (with 1)  displacement  of  the  original tone. For the second
+voice of the melody is intended the third channel of the music processor.
+
+  The program is written in assembler and for it's more  complete  understand
+we publish the source code. More comfortable is loading in the memory of the
+home computer to be done with operator DATA by the BASIC program. After this
+you can save it on tape with the command:
+
+CSAVE "DUET",A#400,E#4C2
+
+  At the address #400 is written the tempo of the replay (from 1 to 50). The
+normal tempo is 7-8. At the adress #401 is written the octave (relative), in
+which the replay is  done.  The normal values are 1 and 2.  The lower values
+respond to higher octave. The begin of the program is from adress #402.  The
+calling is done with CALL #402  from BASIC or with  JSR #402  from assembler
+program. When interrupt of the replay is needed from the keyboard the  F1 or
+RETURN must be pressed or the best - both keys simultaneity.
+  To change the location of the notefile, it's need to  write the lowbyte of
+the  file  at address  #40F,  and the high byte at address #413.  After  the
+change the program must be written on tape.

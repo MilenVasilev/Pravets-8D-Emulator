@@ -1,0 +1,66 @@
+{
+ "title": "PROGRAMI",
+ "files": [
+  {
+   "tap": "disks/src/diskmenu.tap",
+   "name": "MENU",
+   "patch": [
+    "15 FOR I=0 TO 14:READ A:POKE #BFE0+I,A:NEXT",
+    "250 PAPER7:INK0:LPRINT CHR$(2)\"-\"N$;:CALL #BFE0",
+    "270 DATA 169,0,141,241,2,169,13,32,62,2,169,10,76,62,2"
+   ]
+  },
+  {
+   "tap": "software/animacia.tap",
+   "name": "ANIMACIA"
+  },
+  {
+   "tap": "software/asmbasic.tap",
+   "name": "ASEMBLER-BEISIK"
+  },
+  {
+   "tap": "software/basichelper.tap",
+   "name": "UNIVERSALEN INSTRUMENT"
+  },
+  {
+   "tap": "software/basichelperadd.tap",
+   "name": "UNIV.INSTRUMENT DOBAVKA"
+  },
+  {
+   "tap": "software/bigtext.tap",
+   "name": "BIG TEXT"
+  },
+  {
+   "tap": "software/binaryshow.tap",
+   "name": "DVOICHNO IZVEZHDANE"
+  },
+  {
+   "tap": "software/clock.tap",
+   "name": "CHASOVNIK"
+  },
+  {
+   "tap": "software/functionkeys.tap",
+   "name": "FUNKCIONALNI KLAVISHI"
+  },
+  {
+   "tap": "software/hiresmove.tap",
+   "name": "HIRES MOVE"
+  },
+  {
+   "tap": "software/ht21.tap",
+   "name": "HIRES-TEXT"
+  },
+  {
+   "tap": "software/kompresor.tap",
+   "name": "KOMPRESOR"
+  },
+  {
+   "tap": "software/monitor.tap",
+   "name": "MONITOR"
+  },
+  {
+   "tap": "software/scroll.tap",
+   "name": "SKROL NA STRANICI"
+  }
+ ]
+}
